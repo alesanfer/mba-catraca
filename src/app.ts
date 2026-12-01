@@ -2,6 +2,7 @@ import cookie from '@fastify/cookie';
 import formbody from '@fastify/formbody';
 import Fastify, { type FastifyInstance } from 'fastify';
 import { authRoutes } from './auth/routes.js';
+import { checkinRoutes } from './checkin/routes.js';
 import { registerSessionLoader } from './auth/session.js';
 import { eventRoutes } from './events/routes.js';
 import './tickets/seats.js'; // F03: registra a ocupação real (R05) usada pela edição de lotação (R03)
@@ -17,6 +18,7 @@ export async function buildApp(): Promise<FastifyInstance> {
   // ---- Features (cada uma registra suas rotas) ----
   await app.register(authRoutes); // F01
   await app.register(eventRoutes); // F02
+  await app.register(checkinRoutes); // F06
 
   return app;
 }
