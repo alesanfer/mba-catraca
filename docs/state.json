@@ -54,9 +54,9 @@
     },
     "F06": {
       "name": "Check-in",
-      "status": "in_progress",
+      "status": "done",
       "path": "docs/features/F06-checkin",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F06-checkin/evaluations/2026-12-01-2040-e89a204.md"
     },
     "F07": {
       "name": "Painel do evento",
