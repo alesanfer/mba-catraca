@@ -4,6 +4,7 @@ import Fastify, { type FastifyInstance } from 'fastify';
 import { authRoutes } from './auth/routes.js';
 import { registerSessionLoader } from './auth/session.js';
 import { eventRoutes } from './events/routes.js';
+import './tickets/seats.js'; // F03: registra a ocupação real (R05) usada pela edição de lotação (R03)
 
 export async function buildApp(): Promise<FastifyInstance> {
   const app = Fastify({ logger: process.env.NODE_ENV === 'production' ? { level: 'info' } : false });

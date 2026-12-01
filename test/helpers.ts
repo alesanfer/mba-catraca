@@ -3,6 +3,7 @@ import { buildApp } from '../src/app.js';
 import { migrate } from '../src/db/migrate.js';
 import { pool } from '../src/db/pool.js';
 import { seed } from '../src/db/seed.js';
+import { startBackgroundJobs } from '../src/jobs.js';
 
 export const ORG_A = { email: 'org.a@catraca.dev', password: 'catraca123' };
 export const ORG_B = { email: 'org.b@catraca.dev', password: 'catraca123' };
@@ -20,9 +21,13 @@ export async function resetDb(): Promise<void> {
   await seed();
 }
 
+/** Banco zerado + app com os jobs de fundo (despachante do gateway) ligados até o app fechar. */
 export async function setupApp(): Promise<FastifyInstance> {
   await resetDb();
-  return buildApp();
+  const app = await buildApp();
+  const stopJobs = startBackgroundJobs();
+  app.addHook('onClose', async () => stopJobs());
+  return app;
 }
 
 export function cookieFrom(res: LightMyRequestResponse): string {
