@@ -22,6 +22,7 @@ export async function buildApp(): Promise<FastifyInstance> {
   await app.register(storefrontRoutes); // F04
   await app.register(import('./partner/routes.js'), { prefix: '/api/partner' }); // F05
   await app.register((await import('./checkin/routes.js')).checkinRoutes); // F06
+  await app.register((await import('./cancellation/routes.js')).cancellationRoutes); // F08
 
   return app;
 }
