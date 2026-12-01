@@ -36,9 +36,9 @@
     },
     "F03": {
       "name": "Núcleo de compra e gateway simulado",
-      "status": "in_evaluation",
+      "status": "done",
       "path": "docs/features/F03-compra-gateway",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F03-compra-gateway/evaluations/2026-12-01-2043-4144565.md"
     },
     "F04": {
       "name": "Compra na vitrine e Meus ingressos",
