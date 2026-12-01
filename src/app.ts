@@ -18,6 +18,7 @@ export async function buildApp(): Promise<FastifyInstance> {
   // ---- Features (cada uma registra suas rotas) ----
   await app.register(authRoutes); // F01
   await app.register(eventRoutes); // F02
+  await app.register((await import('./checkin/routes.js')).checkinRoutes); // F06
 
   return app;
 }
