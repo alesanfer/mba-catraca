@@ -42,5 +42,14 @@ A porta pode ser trocada com `CATRACA_PORT=4000 npm run up`.
 | Protocolo de avaliação | [docs/evaluation-protocol.md](docs/evaluation-protocol.md) |
 | Estado do projeto | [docs/state.json](docs/state.json) |
 | F01 — Fundação, harness e contas | [docs/features/F01-fundacao-contas/](docs/features/F01-fundacao-contas/) |
+| F02 — Eventos do organizador e vitrine | [docs/features/F02-eventos/](docs/features/F02-eventos/) |
+| F03 — Núcleo de compra e gateway simulado | [docs/features/F03-compra-gateway/](docs/features/F03-compra-gateway/) |
+| F04 — Compra na vitrine e Meus ingressos | [docs/features/F04-vitrine-meus-ingressos/](docs/features/F04-vitrine-meus-ingressos/) |
+| F05 — API de parceiros | [docs/features/F05-api-parceiros/](docs/features/F05-api-parceiros/) |
+| F06 — Check-in | [docs/features/F06-checkin/](docs/features/F06-checkin/) |
+| F07 — Painel do evento | [docs/features/F07-painel/](docs/features/F07-painel/) |
+| F08 — Cancelamento de evento | [docs/features/F08-cancelamento/](docs/features/F08-cancelamento/) |
+
+Cada pasta de feature tem `spec.md`, `plan.md`, `contract.md` e `evaluations/` (relatórios imutáveis do avaliador).
 
 *(seções de decisões e PRs da wave paralela serão completadas ao longo da entrega)*
