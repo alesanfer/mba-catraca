@@ -24,15 +24,15 @@
   "features": {
     "F01": {
       "name": "Fundação, harness e contas",
-      "status": "in_evaluation",
+      "status": "done",
       "path": "docs/features/F01-fundacao-contas",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F01-fundacao-contas/evaluations/2026-12-01-2036-983caeb.md"
     },
     "F02": {
       "name": "Eventos do organizador e vitrine",
-      "status": "in_evaluation",
+      "status": "done",
       "path": "docs/features/F02-eventos",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F02-eventos/evaluations/2026-12-01-2038-4144565.md"
     },
     "F03": {
       "name": "Núcleo de compra e gateway simulado",
@@ -54,9 +54,9 @@
     },
     "F06": {
       "name": "Check-in",
-      "status": "in_progress",
+      "status": "done",
       "path": "docs/features/F06-checkin",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F06-checkin/evaluations/2026-12-01-2040-e89a204.md"
     },
     "F07": {
       "name": "Painel do evento",
