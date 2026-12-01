@@ -36,31 +36,31 @@
     },
     "F03": {
       "name": "Núcleo de compra e gateway simulado",
-      "status": "in_evaluation",
+      "status": "done",
       "path": "docs/features/F03-compra-gateway",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F03-compra-gateway/evaluations/2026-12-01-2015-a04bb29.md"
     },
     "F04": {
       "name": "Compra na vitrine e Meus ingressos",
-      "status": "pending",
+      "status": "in_progress",
       "path": "docs/features/F04-vitrine-meus-ingressos",
       "latestEvaluation": null
     },
     "F05": {
       "name": "API de parceiros",
-      "status": "pending",
+      "status": "in_progress",
       "path": "docs/features/F05-api-parceiros",
       "latestEvaluation": null
     },
     "F06": {
       "name": "Check-in",
-      "status": "pending",
+      "status": "in_progress",
       "path": "docs/features/F06-checkin",
       "latestEvaluation": null
     },
     "F07": {
       "name": "Painel do evento",
-      "status": "pending",
+      "status": "in_progress",
       "path": "docs/features/F07-painel",
       "latestEvaluation": null
     },
