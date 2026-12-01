@@ -52,4 +52,17 @@ A porta pode ser trocada com `CATRACA_PORT=4000 npm run up`.
 
 Cada pasta de feature tem `spec.md`, `plan.md`, `contract.md` e `evaluations/` (relatórios imutáveis do avaliador).
 
-*(seções de decisões e PRs da wave paralela serão completadas ao longo da entrega)*
+### PRs da wave paralela (W4)
+
+F04, F05, F06 e F07 foram implementadas ao mesmo tempo, por quatro agentes, cada uma na sua branch/worktree, e integradas à `main` por PR (merge commit, histórico preservado):
+
+| Feature | PR | Branch |
+|---|---|---|
+| F07 — Painel | [#1](https://github.com/alesanfer/mba-catraca/pull/1) | `feat/F07-painel` |
+| F06 — Check-in | [#2](https://github.com/alesanfer/mba-catraca/pull/2) | `feat/F06-checkin` |
+| F04 — Vitrine e Meus ingressos | [#3](https://github.com/alesanfer/mba-catraca/pull/3) | `feat/F04-vitrine` |
+| F05 — API de parceiros | [#4](https://github.com/alesanfer/mba-catraca/pull/4) | `feat/F05-api` |
+
+Primeiro commit de cada PR: 20:35:31 (F04, F07), 20:35:33 (F06), 20:35:41 (F05). Último commit de implementação: 20:36:30 (F07), 20:36:56 (F06), 20:37:22 (F04), 20:37:47 (F05). Todo primeiro commit é anterior ao último dos outros. Os conflitos em `src/app.ts` (registro de rotas) foram resolvidos ao integrar a `main` em cada branch antes do merge.
+
+*(seção de decisões será completada ao final da entrega)*

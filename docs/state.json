@@ -30,9 +30,9 @@
     },
     "F02": {
       "name": "Eventos do organizador e vitrine",
-      "status": "in_evaluation",
+      "status": "done",
       "path": "docs/features/F02-eventos",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F02-eventos/evaluations/2026-12-01-2038-4144565.md"
     },
     "F03": {
       "name": "Núcleo de compra e gateway simulado",
@@ -42,33 +42,42 @@
     },
     "F04": {
       "name": "Compra na vitrine e Meus ingressos",
-      "status": "in_progress",
+      "status": "done",
       "path": "docs/features/F04-vitrine-meus-ingressos",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F04-vitrine-meus-ingressos/evaluations/2026-12-01-2041-110820f.md"
     },
     "F05": {
       "name": "API de parceiros",
-      "status": "in_progress",
+      "status": "done",
       "path": "docs/features/F05-api-parceiros",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F05-api-parceiros/evaluations/2026-12-01-2041-4824120.md"
     },
     "F06": {
       "name": "Check-in",
-      "status": "in_progress",
+      "status": "done",
       "path": "docs/features/F06-checkin",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F06-checkin/evaluations/2026-12-01-2040-e89a204.md"
     },
     "F07": {
       "name": "Painel do evento",
-      "status": "in_progress",
+      "status": "done",
       "path": "docs/features/F07-painel",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F07-painel/evaluations/2026-12-01-2040-71bde4a.md"
     },
     "F08": {
       "name": "Cancelamento de evento",
-      "status": "pending",
+      "status": "in_progress",
       "path": "docs/features/F08-cancelamento",
       "latestEvaluation": null
     }
+  },
+  "parallelWave": {
+    "wave": "W4",
+    "pullRequests": [
+      "https://github.com/alesanfer/mba-catraca/pull/1",
+      "https://github.com/alesanfer/mba-catraca/pull/2",
+      "https://github.com/alesanfer/mba-catraca/pull/3",
+      "https://github.com/alesanfer/mba-catraca/pull/4"
+    ]
   }
 }
