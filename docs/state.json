@@ -66,18 +66,20 @@
     },
     "F08": {
       "name": "Cancelamento de evento",
-      "status": "in_progress",
+      "status": "done",
       "path": "docs/features/F08-cancelamento",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F08-cancelamento/evaluations/2026-12-01-2047-de66c96.md"
     }
   },
-  "parallelWave": {
-    "wave": "W4",
-    "pullRequests": [
+  "pullRequests": {
+    "W4 (paralela)": [
       "https://github.com/alesanfer/mba-catraca/pull/1",
       "https://github.com/alesanfer/mba-catraca/pull/2",
       "https://github.com/alesanfer/mba-catraca/pull/3",
       "https://github.com/alesanfer/mba-catraca/pull/4"
+    ],
+    "W5": [
+      "https://github.com/alesanfer/mba-catraca/pull/5"
     ]
   }
 }

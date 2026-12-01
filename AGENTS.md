@@ -11,6 +11,9 @@ Catraca: venda de ingressos para eventos pequenos. Leia este arquivo inteiro ant
 | Gates (typecheck + testes automatizados) | `npm run gates` | Roda em container com Postgres efêmero (`compose.gates.yaml`). Precisa passar antes de qualquer PR/merge. |
 | Rodar a seed de novo | `npm run seed` | Idempotente. |
 | Logs do app | `npm run logs` | |
+| Fluxo do avaliador (passos 2–16 do brief) | `npm run flow` | Com o produto no ar; ~2 min (cartões lentos). Rodar na `main` depois de cada merge. |
+
+Ambientes paralelos (ex.: avaliadores simultâneos): exporte `COMPOSE_PROJECT_NAME=<nome>` e `CATRACA_PORT=<porta>` antes de `npm run up`/`docker compose …`; para derrubar e apagar o volume, `docker compose down -v` com as mesmas variáveis.
 
 Pré-requisitos: Docker (Compose v2), Git e Node.js LTS. Nada roda fora de container além do `npm run`.
 

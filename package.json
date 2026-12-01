@@ -8,6 +8,7 @@
     "down": "sh scripts/down.sh",
     "gates": "sh scripts/gates.sh",
     "seed": "sh scripts/seed.sh",
+    "flow": "node scripts/fluxo-avaliador.mjs",
     "logs": "docker compose logs -f app",
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
