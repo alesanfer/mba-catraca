@@ -24,9 +24,9 @@
   "features": {
     "F01": {
       "name": "Fundação, harness e contas",
-      "status": "in_evaluation",
+      "status": "done",
       "path": "docs/features/F01-fundacao-contas",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F01-fundacao-contas/evaluations/2026-12-01-2036-983caeb.md"
     },
     "F02": {
       "name": "Eventos do organizador e vitrine",
