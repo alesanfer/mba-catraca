@@ -2,20 +2,73 @@
   "project": "catraca",
   "updatedAt": "2026-12-01",
   "waves": {
-    "W1": ["F01"],
-    "W2": ["F02"],
-    "W3": ["F03"],
-    "W4": ["F04", "F05", "F06", "F07"],
-    "W5": ["F08"]
+    "W1": [
+      "F01"
+    ],
+    "W2": [
+      "F02"
+    ],
+    "W3": [
+      "F03"
+    ],
+    "W4": [
+      "F04",
+      "F05",
+      "F06",
+      "F07"
+    ],
+    "W5": [
+      "F08"
+    ]
   },
   "features": {
-    "F01": { "name": "Fundação, harness e contas", "status": "in_evaluation", "path": "docs/features/F01-fundacao-contas", "latestEvaluation": null },
-    "F02": { "name": "Eventos do organizador e vitrine", "status": "pending", "path": "docs/features/F02-eventos", "latestEvaluation": null },
-    "F03": { "name": "Núcleo de compra e gateway simulado", "status": "pending", "path": "docs/features/F03-compra-gateway", "latestEvaluation": null },
-    "F04": { "name": "Compra na vitrine e Meus ingressos", "status": "pending", "path": "docs/features/F04-vitrine-meus-ingressos", "latestEvaluation": null },
-    "F05": { "name": "API de parceiros", "status": "pending", "path": "docs/features/F05-api-parceiros", "latestEvaluation": null },
-    "F06": { "name": "Check-in", "status": "pending", "path": "docs/features/F06-checkin", "latestEvaluation": null },
-    "F07": { "name": "Painel do evento", "status": "pending", "path": "docs/features/F07-painel", "latestEvaluation": null },
-    "F08": { "name": "Cancelamento de evento", "status": "pending", "path": "docs/features/F08-cancelamento", "latestEvaluation": null }
+    "F01": {
+      "name": "Fundação, harness e contas",
+      "status": "done",
+      "path": "docs/features/F01-fundacao-contas",
+      "latestEvaluation": "docs/features/F01-fundacao-contas/evaluations/2026-12-01-2008-8c950a6.md"
+    },
+    "F02": {
+      "name": "Eventos do organizador e vitrine",
+      "status": "in_evaluation",
+      "path": "docs/features/F02-eventos",
+      "latestEvaluation": null
+    },
+    "F03": {
+      "name": "Núcleo de compra e gateway simulado",
+      "status": "pending",
+      "path": "docs/features/F03-compra-gateway",
+      "latestEvaluation": null
+    },
+    "F04": {
+      "name": "Compra na vitrine e Meus ingressos",
+      "status": "pending",
+      "path": "docs/features/F04-vitrine-meus-ingressos",
+      "latestEvaluation": null
+    },
+    "F05": {
+      "name": "API de parceiros",
+      "status": "pending",
+      "path": "docs/features/F05-api-parceiros",
+      "latestEvaluation": null
+    },
+    "F06": {
+      "name": "Check-in",
+      "status": "pending",
+      "path": "docs/features/F06-checkin",
+      "latestEvaluation": null
+    },
+    "F07": {
+      "name": "Painel do evento",
+      "status": "pending",
+      "path": "docs/features/F07-painel",
+      "latestEvaluation": null
+    },
+    "F08": {
+      "name": "Cancelamento de evento",
+      "status": "pending",
+      "path": "docs/features/F08-cancelamento",
+      "latestEvaluation": null
+    }
   }
 }

@@ -142,7 +142,7 @@ Regra de ouro do handoff: uma feature só consome o que a anterior **provê no P
 ### F01
 
 - **F01-AC01** Em clone limpo, `npm run up` sobe banco e app, aplica migrações e seed; `$WEB` responde 200 sem nenhum outro passo.
-- **F01-AC02** `npm run down` encerra tudo que a subida iniciou (nenhum container do projeto, porta 3000 fechada); subir de novo funciona e a seed roda de novo sem erro.
+- **F01-AC02** `npm run down` encerra tudo que a subida iniciou (nenhum container do projeto, porta do produto (3333) fechada); subir de novo funciona e a seed roda de novo sem erro.
 - **F01-AC03** `npm run gates` roda typecheck e testes automatizados e termina com código 0.
 - **F01-AC04** A seed cria organizador A, organizador B e participante com as credenciais do README; rodar a seed duas vezes não gera erro nem duplica usuários.
 - **F01-AC05** Participante cria conta (nome, e-mail, senha), entra e sai; e-mail duplicado é rejeitado.
