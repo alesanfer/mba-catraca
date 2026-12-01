@@ -6,8 +6,6 @@ import { html } from '../web/html.js';
 import { message } from '../web/layout.js';
 import { cancelEvent } from './service.js';
 
-const CANCELLED_MSG = 'Evento cancelado. Ingressos confirmados foram estornados e pendentes cancelados.';
-
 // Seção de cancelamento (F08, R11) na página de gestão.
 registerManagementSection({
   id: 'cancel',
@@ -41,5 +39,3 @@ export async function cancellationRoutes(app: FastifyInstance): Promise<void> {
     return reply.redirect(`/organizer/events/${event.id}?msg=cancelled`);
   });
 }
-
-export { CANCELLED_MSG };

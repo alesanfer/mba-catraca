@@ -44,6 +44,7 @@ const SUCCESS: Record<string, string> = {
   created: 'Evento criado como rascunho.',
   updated: 'Evento atualizado.',
   published: 'Evento publicado.',
+  cancelled: 'Evento cancelado. Ingressos confirmados foram estornados e pendentes cancelados.',
 };
 
 // Seção de edição (F02, R01/R03).
