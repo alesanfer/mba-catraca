@@ -43,7 +43,50 @@ export async function signup(app: FastifyInstance, name: string, email: string, 
   return cookieFrom(res);
 }
 
-export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+/** "AAAA-MM-DDTHH:MM" em -03:00, `days` dias a partir de agora (negativo = passado). */
+export function localDateTime(days: number, hour = 21): string {
+  const d = new Date(Date.now() + days * 86_400_000 - 3 * 3_600_000);
+  return `${d.toISOString().slice(0, 10)}T${String(hour).padStart(2, '0')}:00`;
+}
+
+export interface EventForm {
+  name?: string;
+  venue?: string;
+  startsAt?: string;
+  capacity?: string | number;
+  price?: string;
+}
+
+export function eventForm(overrides: EventForm = {}): Record<string, string> {
+  return {
+    name: overrides.name ?? 'Evento de teste',
+    venue: overrides.venue ?? 'Bar do Teste',
+    startsAt: overrides.startsAt ?? localDateTime(30),
+    capacity: String(overrides.capacity ?? 2),
+    price: overrides.price ?? '100,00',
+  };
+}
+
+/** Cria um evento (rascunho) pela interface do organizador e devolve o id. */
+export async function createEventVia(app: FastifyInstance, cookie: string, overrides: EventForm = {}): Promise<string> {
+  const res = await app.inject({ method: 'POST', url: '/organizer/events', headers: { cookie }, payload: eventForm(overrides) });
+  if (res.statusCode !== 302) throw new Error(`criação de evento falhou: ${res.statusCode} ${res.body}`);
+  return /\/organizer\/events\/([^?]+)/.exec(res.headers.location as string)![1]!;
+}
+
+export async function publishVia(app: FastifyInstance, cookie: string, eventId: string): Promise<void> {
+  const res = await app.inject({ method: 'POST', url: `/organizer/events/${eventId}/publish`, headers: { cookie } });
+  if (res.statusCode !== 302) throw new Error(`publicação falhou: ${res.statusCode}`);
+}
+
+/** Cria e publica; devolve o id. */
+export async function publishedEvent(app: FastifyInstance, cookie: string, overrides: EventForm = {}): Promise<string> {
+  const id = await createEventVia(app, cookie, overrides);
+  await publishVia(app, cookie, id);
+  return id;
+}
+
+export const sleep =(ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Espera até `fn` retornar truthy ou estourar o tempo. */
 export async function waitFor<T>(fn: () => Promise<T>, timeoutMs = 5000, stepMs = 25): Promise<T> {
