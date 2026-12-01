@@ -30,9 +30,9 @@
     },
     "F02": {
       "name": "Eventos do organizador e vitrine",
-      "status": "in_evaluation",
+      "status": "done",
       "path": "docs/features/F02-eventos",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F02-eventos/evaluations/2026-12-01-2038-4144565.md"
     },
     "F03": {
       "name": "Núcleo de compra e gateway simulado",
